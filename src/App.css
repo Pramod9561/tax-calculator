@@ -1,0 +1,79 @@
+root {
+  --primary-bg: linear-gradient(135deg, #0f172a 0%, #1e293b 100%);
+  --glass-bg: rgba(255, 255, 255, 0.05);
+  --accent-blue: #38bdf8;
+  --accent-teal: #2dd4bf;
+  --text-main: #ffffff;
+  --text-muted: #94a3b8;
+}
+
+.container {
+  min-height: 100vh;
+  width: 100vw;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--primary-bg);
+  font-family: 'Inter', sans-serif;
+  margin: 0;
+  padding: 20px;
+  box-sizing: border-box;
+}
+
+.glass-card {
+  background: var(--glass-bg);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border-radius: 24px;
+  padding: 40px;
+  width: 100%;
+  max-width: 420px;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.5);
+  color: var(--text-main);
+}
+
+.title { text-align: center; margin-bottom: 30px; font-weight: 700; font-size: 24px; }
+.input-group { margin-bottom: 20px; }
+.label { display: block; font-size: 14px; margin-bottom: 8px; color: var(--text-muted); }
+
+.input {
+  width: 100%;
+  padding: 12px 16px;
+  border-radius: 12px;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  background: rgba(0, 0, 0, 0.2);
+  color: #fff;
+  font-size: 16px;
+  box-sizing: border-box;
+  transition: border-color 0.3s;
+}
+
+.input:focus { border-color: var(--accent-blue); outline: none; }
+
+.calc-button {
+  width: 100%;
+  padding: 16px;
+  border-radius: 12px;
+  border: none;
+  background: var(--accent-blue);
+  color: #0f172a;
+  font-size: 16px;
+  font-weight: 700;
+  cursor: pointer;
+  margin-top: 10px;
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.calc-button:active { transform: scale(0.98); }
+
+.result-box { margin-top: 30px; padding: 20px; background: rgba(255, 255, 255, 0.03); border-radius: 16px; }
+.res-row { display: flex; justify-content: space-between; margin-bottom: 10px; }
+.divider { height: 1px; background: rgba(255,255,255,0.1); margin: 15px 0; }
+.main-result { text-align: center; }
+.res-label { fontSize: 14px; color: var(--text-muted); }
+.res-value { font-size: 36px; font-weight: 800; color: var(--accent-teal); display: block; margin-top: 5px; }
+
+/* Utility classes for dynamic colors */
+.text-error { color: #ff4d4d !important; }
+.text-success { color: var(--accent-teal) !important; }
